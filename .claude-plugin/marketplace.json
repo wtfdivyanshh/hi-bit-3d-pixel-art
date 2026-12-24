@@ -1,0 +1,13 @@
+{
+  "name": "ak47-christmas",
+  "owner": {
+    "name": "wtfdivyanshh"
+  },
+  "plugins": [
+    {
+      "name": "ak47-christmas",
+      "source": "./",
+      "description": "An interactive pixel art AK-47 in 3D, dressed up for Christmas: run it, reskin it, film it."
+    }
+  ]
+}

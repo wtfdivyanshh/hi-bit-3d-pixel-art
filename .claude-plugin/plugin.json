@@ -1,0 +1,11 @@
+{
+  "name": "ak47-christmas",
+  "description": "An interactive pixel art AK-47 in 3D, dressed up for Christmas: run it, reskin it, film it.",
+  "version": "1.0.0",
+  "author": {
+    "name": "wtfdivyanshh",
+    "url": "https://github.com/wtfdivyanshh"
+  },
+  "repository": "https://github.com/wtfdivyanshh/ak47-christmas",
+  "license": "MIT"
+}

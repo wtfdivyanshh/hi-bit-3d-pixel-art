@@ -1,0 +1,26 @@
+{
+  "name": "ak47-christmas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5210 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "shot": "node tools/shot.mjs",
+    "film": "node tools/film.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jersey-10": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.5"
+  },
+  "description": "An interactive pixel art AK-47 in 3D, dressed up for Christmas. Three.js.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19"
+  }
+}
