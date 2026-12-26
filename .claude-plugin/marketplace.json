@@ -1,12 +1,12 @@
 {
-  "name": "ak47-christmas",
+  "name": "hi-bit-3d-pixel-art",
   "owner": {
     "name": "wtfdivyanshh"
   },
   "plugins": [
     {
       "name": "ak47-christmas",
-      "source": "./",
+      "source": "./ak47-christmas",
       "description": "An interactive pixel art AK-47 in 3D, dressed up for Christmas: run it, reskin it, film it."
     }
   ]

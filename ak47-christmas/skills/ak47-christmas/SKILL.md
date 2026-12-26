@@ -5,11 +5,11 @@ description: Runs, changes and films the Christmas AK-47, an interactive pixel a
 
 # AK-47 Christmas
 
-One gun, built as a real 3D model and drawn as pixel art. The project is the repository itself.
+One gun, built as a real 3D model and drawn as pixel art. The project is the folder `ak47-christmas` of the repository.
 
 ## First
 
-1. No project yet? `git clone https://github.com/wtfdivyanshh/ak47-christmas.git`, then `npm install` in it. Work in that clone, never in the folder of this skill.
+1. No project yet? `git clone https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art.git`, then `npm install` in its folder `ak47-christmas`. Work in that clone, never in the folder of this skill.
 2. `npm run dev`, then http://localhost:5210. Needs Node 20.19 or newer.
 3. Look before you change anything: `npm run shot -- side="f.at(4,[0.35,0,0,1,0,0,5])"` writes `shots/side.png`. Open the picture.
 

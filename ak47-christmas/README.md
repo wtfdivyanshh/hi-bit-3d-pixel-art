@@ -1,5 +1,7 @@
 # AK-47 Christmas
 
+[← All the art](../README.md)
+
 A pixel art AK-47 in real 3D that dresses itself up for Christmas. Turn it, throw snowballs with it, take it apart, change its skin. It runs in the browser with Three.js.
 
 ![A pixel art AK-47 puts on a candy cane magazine, fairy lights, snow and a Santa hat, fires snowballs and comes apart](media/preview.webp)
@@ -29,8 +31,8 @@ A pixel art AK-47 in real 3D that dresses itself up for Christmas. Turn it, thro
 You need [Node](https://nodejs.org) 20.19 or newer.
 
 ```
-git clone https://github.com/wtfdivyanshh/ak47-christmas.git
-cd ak47-christmas
+git clone https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art.git
+cd hi-bit-3d-pixel-art/ak47-christmas
 npm install
 npm run dev
 ```
@@ -52,22 +54,14 @@ Then open http://localhost:5210. `npm run build` puts a finished page into `dist
 
 On a phone, use the buttons at the top.
 
-## Use it as a Claude Code skill
-
-Give Claude Code this link and say "install this skill":
+## Use it as a Claude Code plugin
 
 ```
-https://github.com/wtfdivyanshh/ak47-christmas
+/plugin marketplace add wtfdivyanshh/hi-bit-3d-pixel-art
+/plugin install ak47-christmas@hi-bit-3d-pixel-art
 ```
 
-Or as a plugin:
-
-```
-/plugin marketplace add wtfdivyanshh/ak47-christmas
-/plugin install ak47-christmas@ak47-christmas
-```
-
-Then ask for things like "add a Halloween skin", "engrave my name on it" or "film the show again".
+Then ask for things like "add a new skin", "write my name on it" or "film the show again".
 
 ## Where things are
 
