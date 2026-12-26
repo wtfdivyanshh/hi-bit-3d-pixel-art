@@ -1,6 +1,12 @@
 # Hi-Bit 3D Pixel Art
 
-Weapons as hi-bit pixel art in real 3D. Every piece runs in the browser: turn it, use it, take it apart, change its skin, or let it play its own show.
+Weapons as hi-bit pixel art in real 3D. They run in your browser: turn them, use them, take them apart.
+
+1. [AK-47 Christmas](ak47-christmas)
+2. [Voidblade Katana](voidblade-katana)
+3. [Nightfall Rifle](nightfall-rifle)
+
+**[Make your own →](MAKE-YOUR-OWN.md)**
 
 ## 1. [AK-47 Christmas](ak47-christmas)
 
@@ -45,14 +51,9 @@ npm run dev
 
 The terminal shows the address to open. For the others, use `ak47-christmas` or `nightfall-rifle` in the second line.
 
-## Use them with Claude Code
+## Make your own
 
-```
-/plugin marketplace add wtfdivyanshh/hi-bit-3d-pixel-art
-/plugin install voidblade-katana@hi-bit-3d-pixel-art
-```
-
-The other two are called `ak47-christmas` and `nightfall-rifle`.
+No drawing and no 3D skills needed. The guide is short and simple: **[Make your own](MAKE-YOUR-OWN.md)**
 
 ## Credits
 
