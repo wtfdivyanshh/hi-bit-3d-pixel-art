@@ -1,84 +1,33 @@
 # AK-47 Christmas
 
-[← All the art](../README.md)
+A Christmas AK-47 with a candy cane magazine, lights, snow and a Santa hat. It fires snowballs.
 
-A pixel art AK-47 in real 3D that dresses itself up for Christmas. Turn it, throw snowballs with it, take it apart, change its skin. It runs in the browser with Three.js.
+![AK-47 Christmas](../media/ak47-christmas.webp)
 
-![A pixel art AK-47 puts on a candy cane magazine, fairy lights, snow and a Santa hat, fires snowballs and comes apart](../media/ak47-christmas.webp)
+**[Watch the video](media/ak47-christmas.mp4)**
 
-[Watch the video with sound](media/ak47-christmas.mp4)
-
-## What it does
-
-- **Candy cane magazine** that swaps with the plain steel one
-- **Fairy lights** that blink, snow with icicles, a Santa hat, a bow, holly and bells that swing
-- **Engraved** NAUGHTY on one side and NICE on the other, or your own words
-- **Fires snowballs** and throws out wrapped peppermints
-- **Comes apart** into floating pieces and goes together again
-- **Five skins** and two looks, Pixel and Toon
-- **A 29 second show**, ready to record
-
-| Christmas, the NICE side | Taken apart |
+| ![](media/nice.webp) | ![](media/apart.webp) |
 |---|---|
-| ![The other side of the gun, engraved NICE](media/nice.webp) | ![The gun in floating pieces](media/apart.webp) |
-| **Gingerbread** | **Frozen** |
-| ![The gingerbread skin](media/gingerbread.webp) | ![The frozen blue skin](media/frozen.webp) |
-| **Krampus** | **Classic** |
-| ![The dark Krampus skin](media/krampus.webp) | ![The plain gun without decorations](media/classic.webp) |
+| ![](media/gingerbread.webp) | ![](media/frozen.webp) |
+
+## Controls
+
+| Press | It does |
+|---|---|
+| Click or Space | fire |
+| Drag, scroll | turn, zoom |
+| P | play the show |
+| D | take apart |
+| T | change the colour |
+| L S H B M | lights, snow, hat, bow, magazine |
+
+On a phone, use the buttons on the screen.
 
 ## Run it
 
-You need [Node](https://nodejs.org) 20.19 or newer.
-
 ```
-git clone https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art.git
-cd hi-bit-3d-pixel-art/ak47-christmas
 npm install
 npm run dev
 ```
 
-Then open http://localhost:5210. `npm run build` puts a finished page into `dist`, which any static host can serve.
-
-## Controls
-
-| Input | What it does |
-|---|---|
-| Drag, scroll | turn, zoom |
-| Click or Space | throw a snowball, hold to keep firing |
-| P | play the show |
-| D | take apart, put together |
-| T | next skin |
-| L S H B M | lights, snow, hat, bow and bells, candy cane magazine |
-| 1 2 3 4, 0 | views, reset |
-| R, V | reload, sound |
-
-On a phone, use the buttons at the top.
-
-## Put your words on it
-
-Open `src/my.js` and change NAUGHTY and NICE to anything you like. Save, and the gun shows it.
-
-## Where things are
-
-| Change | File |
-|---|---|
-| The words on it | `src/my.js` |
-| Shape and parts | `src/ak47/model.js` |
-| Skins | `src/ak47/themes.js` |
-| Colours and materials | `src/ak47/look.js` |
-| Movement, controls, the show | `src/ak47/index.js` |
-| Outlines, wall, light shafts, snowfall | `src/ak47/post.js` |
-| The Toon look | `src/ak47/toon.js` |
-| Buttons | `src/switch.js`, `src/style.css` |
-| Pictures and film | `tools/` |
-
-## Credits
-
-- The gun, its decorations, skins and show were made for this project. The drawing style, and the engine code behind it, come from [dotta-experiments](https://github.com/aimrdy/dotta-experiments) by aimrdy (MIT).
-- The sounds build on recordings by [Kenney](https://kenney.nl) (CC0).
-- The tune in the video is Jingle Bells by James Pierpont, 1857, public domain.
-- Made with [Claude Code](https://claude.com/claude-code).
-
-## License
-
-[MIT](../LICENSE)
+Your words go in `src/my.js`.
