@@ -16,7 +16,7 @@ Pixel art weapons in real 3D. They run in your browser. Turn them, use them, tak
 
 ## Make your own
 
-Give this link to your AI agent, for example Claude Code, and say what you want:
+Give this link to your AI agent and say what you want:
 
 > Make me a katana from https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art
 
