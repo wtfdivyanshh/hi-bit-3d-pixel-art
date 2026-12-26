@@ -19,11 +19,15 @@ Open http://localhost:5230. The katana is on your screen.
 
 ## 2. Change something small
 
-Open `src/gun/model.js`, find `NAME = 'DIVYANSH'`, and write your own name with these letters: A D H I M N S V Y. Save, and the page shows it.
+Open `src/my.js`, and write your name:
 
-For any other letter, or a new colour, open Claude Code in the same folder and ask:
+```js
+export const NAME = 'MAX';
+```
 
-> Write MAX on the blade.
+Save, and the blade shows it.
+
+For a new colour, open Claude Code in the same folder and ask:
 
 > Add a green skin with green fire and make it the default.
 
@@ -33,7 +37,7 @@ Choose the project that is closest to your idea: a blade starts from the katana,
 
 > Make a battle axe in this style. Build the shape new, from my picture. Keep the pixel look, the fire, the buttons and the show.
 
-Then look at it and say what to change, one thing at a time:
+It asks what to write on it and which colours you like. Then look at it and say what to change, one thing at a time:
 
 > The handle is too thin.
 

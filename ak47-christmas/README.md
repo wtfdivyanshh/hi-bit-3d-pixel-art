@@ -4,7 +4,7 @@
 
 A pixel art AK-47 in real 3D that dresses itself up for Christmas. Turn it, throw snowballs with it, take it apart, change its skin. It runs in the browser with Three.js.
 
-![A pixel art AK-47 puts on a candy cane magazine, fairy lights, snow and a Santa hat, fires snowballs and comes apart](media/preview.webp)
+![A pixel art AK-47 puts on a candy cane magazine, fairy lights, snow and a Santa hat, fires snowballs and comes apart](../media/ak47-christmas.webp)
 
 [Watch the video with sound](media/ak47-christmas.mp4)
 
@@ -12,7 +12,7 @@ A pixel art AK-47 in real 3D that dresses itself up for Christmas. Turn it, thro
 
 - **Candy cane magazine** that swaps with the plain steel one
 - **Fairy lights** that blink, snow with icicles, a Santa hat, a bow, holly and bells that swing
-- **Engraved** NAUGHTY on one side and NICE on the other
+- **Engraved** NAUGHTY on one side and NICE on the other, or your own words
 - **Fires snowballs** and throws out wrapped peppermints
 - **Comes apart** into floating pieces and goes together again
 - **Five skins** and two looks, Pixel and Toon
@@ -54,20 +54,16 @@ Then open http://localhost:5210. `npm run build` puts a finished page into `dist
 
 On a phone, use the buttons at the top.
 
-## Use it as a Claude Code plugin
+## Put your words on it
 
-```
-/plugin marketplace add wtfdivyanshh/hi-bit-3d-pixel-art
-/plugin install ak47-christmas@hi-bit-3d-pixel-art
-```
-
-Then ask for things like "add a new skin", "write my name on it" or "film the show again".
+Open `src/my.js` and change NAUGHTY and NICE to anything you like. Save, and the gun shows it.
 
 ## Where things are
 
 | Change | File |
 |---|---|
-| Shape, parts, engraving | `src/ak47/model.js` |
+| The words on it | `src/my.js` |
+| Shape and parts | `src/ak47/model.js` |
 | Skins | `src/ak47/themes.js` |
 | Colours and materials | `src/ak47/look.js` |
 | Movement, controls, the show | `src/ak47/index.js` |
@@ -85,4 +81,4 @@ Then ask for things like "add a new skin", "write my name on it" or "film the sh
 
 ## License
 
-[MIT](LICENSE)
+[MIT](../LICENSE)

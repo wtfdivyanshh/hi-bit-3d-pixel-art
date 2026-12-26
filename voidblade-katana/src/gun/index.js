@@ -168,7 +168,7 @@ export default function create({ still = false, solo = false } = {}) {
   // Views chosen beforehand. turn: to the side, tipped, leaning; at: the place that comes to the middle; span: how many units are seen round it
   const SHOTS = [
     { name: 'Guard and flowers', icon: 'bloom', turn: [-0.75, 0.16, 0.1], at: () => [-0.2, 0.0, 0], span: 4.6 },
-    { name: 'The name', icon: 'casket', turn: [0.18, 0.1, 0.08], at: () => [1.75, 0.35, 0], span: 3.6 },
+    { name: 'Blade', icon: 'casket', turn: [0.18, 0.1, 0.08], at: () => [1.75, 0.35, 0], span: 3.6 },
     { name: 'Point', icon: 'point', turn: [-0.35, 0.16, 0.2], at: () => [5.6, 0.6, 0], span: 4.6 },
     { name: 'Grip', icon: 'grip', turn: [0.45, 0.14, 0.1], at: () => [-3.4, 0.5, 0], span: 4.4 },
   ];

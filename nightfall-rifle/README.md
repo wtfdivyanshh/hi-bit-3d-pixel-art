@@ -4,7 +4,7 @@
 
 A pixel art sci-fi rifle in real 3D, ivory white and gold, wrapped in violet fire. Turn it, fire it, take it apart, change its skin. It runs in the browser with Three.js.
 
-![A white and gold pixel art rifle puts itself together, catches violet fire, shoots and comes apart](media/preview.webp)
+![A white and gold pixel art rifle puts itself together, catches violet fire, shoots and comes apart](../media/nightfall-rifle.webp)
 
 [Watch the video with sound](media/nightfall-rifle.mp4)
 
@@ -12,7 +12,7 @@ A pixel art sci-fi rifle in real 3D, ivory white and gold, wrapped in violet fir
 
 - **Burns** with ribbons and tongues of violet fire that trail behind every move and break up into square pixels
 - **Fires** with a violet flash, a kick and flying cases, and reloads
-- **Details:** a big scope with glowing glass, a cluster of barrels, engraved gold scrollwork, folding legs, the maker's name on the stock
+- **Details:** a big scope with glowing glass, a cluster of barrels, engraved gold scrollwork, folding legs, your name on the stock
 - **Comes apart** into floating pieces and goes together again
 - **Five skins** and two looks, Pixel and Toon
 - **A 31 second show**, ready to record
@@ -24,8 +24,6 @@ A pixel art sci-fi rifle in real 3D, ivory white and gold, wrapped in violet fir
 | ![The white and gold skin](media/side.webp) | ![The black and violet skin](media/voidfire.webp) |
 | **Nightfall** | **Blood Moon** |
 | ![The black and gold skin](media/nightfall.webp) | ![The red skin](media/blood-moon.webp) |
-| **Abyss** | **The Toon look** |
-| ![The sea green skin](media/abyss.webp) | ![The rifle with smooth cartoon edges](media/toon.webp) |
 
 ## Run it
 
@@ -55,20 +53,22 @@ Then open http://localhost:5220. `npm run build` puts a finished page into `dist
 
 On a phone, use the buttons at the top.
 
-## Use it as a Claude Code plugin
+## Put your name on it
 
-```
-/plugin marketplace add wtfdivyanshh/hi-bit-3d-pixel-art
-/plugin install nightfall-rifle@hi-bit-3d-pixel-art
+It comes without a name. Open `src/my.js` and write yours:
+
+```js
+export const NAME = 'MAX';
 ```
 
-Then ask for things like "add a new skin", "write my name on it" or "film the show again".
+Save, and the weapon shows it.
 
 ## Where things are
 
 | Change | File |
 |---|---|
-| Shape, parts, the name on it (`NAME`) | `src/gun/model.js` |
+| The name on it | `src/my.js` |
+| Shape and parts | `src/gun/model.js` |
 | The fire: ribbons, tongues, wisps | `src/gun/flames.js` |
 | Where it burns (`FIRE`), movement, controls, the show | `src/gun/index.js` |
 | Skins | `src/gun/themes.js` |
@@ -86,4 +86,4 @@ Then ask for things like "add a new skin", "write my name on it" or "film the sh
 
 ## License
 
-[MIT](LICENSE)
+[MIT](../LICENSE)

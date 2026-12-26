@@ -1,6 +1,8 @@
 // Nightfall: a heavy black and gold rifle. x along the barrels (muzzle at +x), y up, z to its right hand side. Built in named groups that move on their own.
 import * as THREE from 'three/webgpu';
 import { Parts, across, box, coil, disc, slab, turned } from './shapes.js';
+import { letters } from '../font.js';
+import { NAME } from '../my.js';
 
 const TAU = Math.PI * 2, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 export const BORE = 0.62, MUZZLE = 7.95, BACK = -6.4, SIGHT = 2.02, PORT = V(-0.5, 0.82, 0.55), TRIGGER = V(-1.0, -0.22, 0), HIP = V(3.4, -0.62, 0), GLASS = V(1.86, SIGHT, 0);
@@ -29,9 +31,8 @@ function ornament(P, map, l, w, k = 1) {
 const face = (x, y, z, s, a = 0) => { const c = Math.cos(a), n = Math.sin(a); return (u, v, h) => V(x + u * c - v * n, y + u * n + v * c, (z + h) * s); };
 const frame = (P, map, pts, r = 0.03) => { for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length]; vine(P, map, [a, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], b], r, 0.8, true); } };
 
-// the maker's name, in square letters
-const FONT = { A: '111101111101101', D: '110101101101110', H: '101101111101101', I: '111010010010111', N: '10011101101110011001', S: '111100111001111', V: '101101101101010', Y: '101101010010010' }, NAME = 'DIVYANSH';
-const write = (P, text, cx, cy, z, cell, s, ramp, bias, kind = 'flat') => { P.next(); const wides = [...text].map((ch) => FONT[ch].length / 5), wide = wides.reduce((a, b) => a + b + 1, -1); let left = 0; [...text].forEach((ch, k) => { const w = wides[k]; [...FONT[ch]].forEach((on, i) => { if (on === '1') P.add(kind, new THREE.BoxGeometry(cell, cell, 0.03).translate(cx + (left + (i % w) - wide / 2 + 0.5) * cell * s, cy + (2 - Math.floor(i / w)) * cell, z * s), ramp, { bias }); }); left += w + 1; }); };
+// the owner's name, in square letters; the text is in ../my.js
+const write = (P, text, cx, cy, z, cell, s, ramp, bias) => { const { cells, wide } = letters(text), c = Math.min(cell, 2.1 / wide); if (cells.length) P.next(); for (const [x, y] of cells) P.add('flat', new THREE.BoxGeometry(c, c, 0.03).translate(cx + (x - wide / 2 + 0.5) * c * s, cy + (2 - y) * c, z * s), ramp, { bias }); }; // a long text gets smaller letters
 
 export function forge() {
   const G = {}, on = (name) => (G[name] ||= new Parts()), both = (f) => { f(1); f(-1); }, flute = (v, u) => [u, v.x, 1]; let P;

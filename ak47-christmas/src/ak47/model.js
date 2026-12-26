@@ -1,6 +1,8 @@
 // The Christmas AK-47: x along the barrel (muzzle at +x), y up, z to its right hand side. Built in named groups that move on their own.
 import * as THREE from 'three/webgpu';
 import { Parts, across, box, coil, disc, slab, turned } from './shapes.js';
+import { letters } from '../font.js';
+import { LEFT, RIGHT } from '../my.js';
 
 const TAU = Math.PI * 2, V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 export const BORE = 0.72, MUZZLE = 6.78, BACK = -6.3, PORT = V(0.75, 0.9, 0.5), TRIGGER = V(-0.45, -0.22, 0), HOOK = V(-5.1, -0.98, 0), HATPIN = V(5.72, 1.42, 0);
@@ -22,8 +24,7 @@ function cane(long, half, thick) {
   for (let i = 0; i < N; i++) for (let j = 0; j < M; j++) { const a = i * (M + 1) + j, b = a + M + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); return g;
 }
 
-const FONT = { A: '111101111101101', C: '111100100100111', E: '111100110100111', G: '111100101101111', H: '101101111101101', I: '111010010010111', N: '111101101101101', T: '111010010010010', U: '101101101101111', Y: '101101010010010' };
-const write = (P, text, cx, cy, z, cell, s, ramp, bias) => { P.next(); const wide = text.length * 4 - 1; [...text].forEach((ch, k) => [...FONT[ch]].forEach((on, i) => { if (on === '1') P.add('flat', new THREE.BoxGeometry(cell, cell, 0.03).translate(cx + ((k * 4 + (i % 3)) - wide / 2 + 0.5) * cell * s, cy + (2 - Math.floor(i / 3)) * cell, z * s), ramp, { bias }); })); };
+const write = (P, text, cx, cy, z, cell, s, ramp, bias) => { const { cells, wide } = letters(text), c = Math.min(cell, 1.6 / wide); if (cells.length) P.next(); for (const [x, y] of cells) P.add('flat', new THREE.BoxGeometry(c, c, 0.03).translate(cx + (x - wide / 2 + 0.5) * c * s, cy + (2 - y) * c, z * s), ramp, { bias }); }; // a long text gets smaller letters
 
 // snow lying on an edge: a soft cushion along a line, thick here and thin there, with drips over its sides
 const rnd = (i) => { const q = Math.sin(i * 127.1 + 11.7) * 43758.5; return q - Math.floor(q); };
@@ -49,7 +50,7 @@ export function forge() {
   P = on('receiver'); P.next().add('coat', slab([[-2.3, 0.62], [-2.3, -0.12, 0.08], [-2.1, -0.26, 0.08], [1.86, -0.26, 0.05], [1.98, -0.12], [1.98, 0.62]], -0.44, 0.44, { b: 0.05 }), 'gun');
   P.next().add('flat', box(-2.0, 1.4, 0.61, 0.635, -0.33, 0.33, 0.004), 'rubber', { bias: 0.05 });
   both((s) => { P.next().add('coat', slab([[-2.26, 0.5], [-2.26, 0.62], [1.94, 0.62], [1.94, 0.5]], 0.43 * s, 0.475 * s, { b: 0.012 }), 'gun', { bias: 0.1 }); P.next().add('coat', slab([[0.52, 0.1, 0.05], [0.56, 0.24, 0.05], [1.36, 0.24, 0.05], [1.4, 0.1, 0.05]], 0.43 * s, 0.452 * s, { b: 0.008 }), 'gun', { bias: -0.12 }); P.next().add('metal', slab([[1.42, 0.44], [1.42, -0.2], [1.96, -0.2], [1.96, 0.44]], 0.42 * s, 0.47 * s, { b: 0.02 }), 'gun', { bias: 0.05 }); });
-  write(P, 'NAUGHTY', -1.08, -0.06, 0.45, 0.054, 1, 'gold', 0.72); write(P, 'NICE', -1.0, 0.02, 0.45, 0.07, -1, 'gold', 0.72);
+  write(P, LEFT, -1.08, -0.06, 0.45, 0.054, 1, 'gold', 0.72); write(P, RIGHT, -1.0, 0.02, 0.45, 0.07, -1, 'gold', 0.72);
   RIVETS.forEach(([x, y]) => both((s) => P.next().add('metal', disc(x, y, 0.062, 0.45 * s, 0.5 * s, { n: 10, b: 0.016 }), 'steel', { bias: -0.04 })));
   P.next().add('matte', slab([[-1.5, -0.22], [-1.5, -0.3], [-1.32, -0.34], [-1.18, -0.86, 0.1], [0.02, -0.92, 0.12], [0.2, -0.3], [0.42, -0.3], [0.42, -0.22]], -0.13, 0.13, { b: 0.025, holes: [[[-1.22, -0.36, 0.06], [-1.1, -0.8, 0.08], [-0.04, -0.85, 0.1], [0.1, -0.36, 0.06]]] }), 'gun', { bias: 0.08 }); // trigger guard
   P.next().add('metal', slab([[0.28, -0.24], [0.3, -0.56, 0.05], [0.42, -0.6, 0.04], [0.44, -0.24]], -0.16, 0.16), 'steel', { bias: -0.12 }); // magazine catch

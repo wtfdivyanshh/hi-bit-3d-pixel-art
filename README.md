@@ -8,6 +8,8 @@ Weapons as hi-bit pixel art in real 3D. They run in your browser: turn them, use
 
 **[Make your own →](MAKE-YOUR-OWN.md)**
 
+> **AI agents:** read [AGENTS.md](AGENTS.md) first. Ask the person which name, colour and style they want before you build.
+
 ## 1. [AK-47 Christmas](ak47-christmas)
 
 [![AK-47 Christmas](media/ak47-christmas.webp)](ak47-christmas)
@@ -51,7 +53,22 @@ npm run dev
 
 The terminal shows the address to open. For the others, use `ak47-christmas` or `nightfall-rifle` in the second line.
 
-## Make your own
+## Make it yours
+
+The weapons come without a name. Open `src/my.js`, write your name, save.
+
+Or give this link to an AI agent. It asks what name, colour and style you want, then builds it:
+
+```
+https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art
+```
+
+In Claude Code you can also install it as a skill:
+
+```
+/plugin marketplace add wtfdivyanshh/hi-bit-3d-pixel-art
+/plugin install hi-bit-3d-pixel-art@hi-bit-3d-pixel-art
+```
 
 No drawing and no 3D skills needed. The guide is short and simple: **[Make your own](MAKE-YOUR-OWN.md)**
 
