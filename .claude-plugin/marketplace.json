@@ -13,6 +13,11 @@
       "name": "voidblade-katana",
       "source": "./voidblade-katana",
       "description": "An interactive pixel art katana in 3D that burns with violet fire: run it, reskin it, film it."
+    },
+    {
+      "name": "nightfall-rifle",
+      "source": "./nightfall-rifle",
+      "description": "An interactive pixel art sci-fi rifle in 3D, wrapped in violet fire: run it, reskin it, film it."
     }
   ]
 }

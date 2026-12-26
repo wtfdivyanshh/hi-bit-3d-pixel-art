@@ -1,0 +1,11 @@
+{
+  "name": "nightfall-rifle",
+  "description": "An interactive pixel art sci-fi rifle in 3D, wrapped in violet fire: run it, reskin it, film it.",
+  "version": "1.0.0",
+  "author": {
+    "name": "wtfdivyanshh",
+    "url": "https://github.com/wtfdivyanshh"
+  },
+  "repository": "https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art",
+  "license": "MIT"
+}
