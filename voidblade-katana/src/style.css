@@ -1,0 +1,49 @@
+@import '@fontsource/jersey-10/latin-400.css';
+
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--page); transition: background-color .4s; }
+canvas { position: fixed; left: 0; top: 0; display: block; image-rendering: pixelated; touch-action: none; outline: none; opacity: 0; transition: opacity .7s ease; cursor: grab; }
+canvas.smooth { image-rendering: auto; }
+canvas.ready { opacity: 1; }
+canvas.hot { cursor: pointer; }
+canvas.dragging { cursor: grabbing; }
+canvas.flat { z-index: 1; cursor: default; transition-duration: .35s; }
+canvas.flat.turn { cursor: grab; }
+canvas.flat.turn.dragging { cursor: grabbing; }
+
+/* the switch between two looks of one thing */
+.switch { --at: 0; position: fixed; z-index: 2; left: 50%; bottom: max(22px, env(safe-area-inset-bottom)); translate: -50%; display: grid; grid-template-columns: repeat(var(--n), 92px); padding: 3px; background: #0c0a0de0; border: 1px solid #ffffff14; animation: switch-in .6s .5s backwards; }
+.switch::before { content: ''; position: absolute; left: 3px; top: 3px; bottom: 3px; width: 92px; background: var(--mark, #3a2733); box-shadow: inset 0 0 0 1px var(--rim, #ffc3d538); translate: calc(var(--at) * 100%); transition: translate .28s cubic-bezier(.3, .9, .3, 1); }
+.switch button { position: relative; border: 0; padding: 8px 0 9px; background: none; color: #a0939b; font: 22px/22px 'Jersey 10', monospace; cursor: pointer; outline: none; transition: color .2s; -webkit-tap-highlight-color: transparent; }
+.switch button:hover { color: #e6d7de; }
+.switch button[aria-checked=true] { color: var(--lit, #ffd9e4); }
+.switch button:focus-visible { box-shadow: 0 0 0 2px #ffc3d5; }
+/* back to the start, and to the views chosen beforehand: the same kind of bar */
+.views { --at: 0; left: max(20px, env(safe-area-inset-left)); }
+.bar { position: fixed; z-index: 2; top: max(20px, env(safe-area-inset-top)); display: grid; grid-template-columns: repeat(var(--n), 46px); padding: 3px; background: #0c0a0de0; border: 1px solid #ffffff14; animation: switch-in .6s .5s backwards; }
+.views::before { content: ''; position: absolute; left: 3px; top: 3px; bottom: 3px; width: 46px; background: var(--mark, #3a2733); box-shadow: inset 0 0 0 1px var(--rim, #ffc3d538); translate: calc(var(--at) * 100%); transition: translate .28s cubic-bezier(.3, .9, .3, 1), opacity .3s; }
+.views.off::before { opacity: 0; }
+.bar button { position: relative; height: 40px; padding: 0; display: grid; place-items: center; border: 0; background: none; color: #a0939b; cursor: pointer; outline: none; transition: color .2s; -webkit-tap-highlight-color: transparent; }
+.views button:first-child svg { transition: rotate .9s cubic-bezier(.3, .8, .3, 1); }
+.bar button:hover { color: #e6d7de; }
+.bar button[aria-pressed=true] { color: var(--lit, #ffd9e4); }
+.bar button:focus-visible { box-shadow: 0 0 0 2px #ffc3d5; }
+/* parts to put on: every button has a mark of its own; the last one only acts */
+.kit { right: max(20px, env(safe-area-inset-right)); }
+.kit button { isolation: isolate; }
+.kit button::before { content: ''; position: absolute; z-index: -1; inset: 0; background: var(--mark, #3a2733); box-shadow: inset 0 0 0 1px var(--rim, #ffc3d538); scale: 1 0; transform-origin: bottom; transition: scale .28s cubic-bezier(.3, .9, .3, 1); }
+.kit button[aria-pressed=true]::before { scale: 1; }
+.kit .apart { border-left: 1px solid #ffffff14; }
+@media (max-width: 720px) { .kit { right: auto; left: max(20px, env(safe-area-inset-left)); top: calc(max(20px, env(safe-area-inset-top)) + 58px); } }
+.amber { --mark: var(--mark-is, #3b2f16); --rim: var(--rim-is, #ffd76a40); --lit: var(--lit-is, #ffe3a0); }
+.dots { position: fixed; z-index: 2; right: 22px; bottom: max(22px, env(safe-area-inset-bottom)); display: flex; padding: 3px; background: #0c0a0de0; border: 1px solid #ffffff14; animation: switch-in .6s .5s backwards; }
+.dots button { width: 36px; height: 39px; padding: 0; border: 0; background: none; cursor: pointer; outline: none; display: grid; place-items: center; -webkit-tap-highlight-color: transparent; }
+.dots button::before { content: ''; width: 14px; height: 14px; background: var(--dot); box-shadow: 0 0 0 1px #ffffff2e; transition: box-shadow .2s; }
+.dots button:hover::before { box-shadow: 0 0 0 1px #ffffff80; }
+.dots button[aria-checked=true]::before { box-shadow: 0 0 0 2px #0c0a0d, 0 0 0 4px #ffffffd0; }
+.dots button:focus-visible { box-shadow: 0 0 0 2px #ffffff90; }
+@media (max-width: 640px) { .dots { right: 50%; translate: 50%; bottom: calc(max(22px, env(safe-area-inset-bottom)) + 56px); } }
+@media (max-width: 440px) { .views { grid-template-columns: repeat(var(--n), 39px); } .views::before { width: 39px; } }
+@keyframes switch-in { from { opacity: 0; } }
+
+/* small phones: all the buttons of the kit in one row */
+@media (max-width: 440px) { .kit { left: 10px; grid-template-columns: repeat(var(--n), 42px); } .views { left: 10px; } }

@@ -8,6 +8,11 @@
       "name": "ak47-christmas",
       "source": "./ak47-christmas",
       "description": "An interactive pixel art AK-47 in 3D, dressed up for Christmas: run it, reskin it, film it."
+    },
+    {
+      "name": "voidblade-katana",
+      "source": "./voidblade-katana",
+      "description": "An interactive pixel art katana in 3D that burns with violet fire: run it, reskin it, film it."
     }
   ]
 }
