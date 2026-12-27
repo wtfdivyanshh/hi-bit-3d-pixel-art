@@ -1,6 +1,6 @@
 # Hi-Bit 3D Pixel Art
 
-Pixel art weapons in real 3D. They run in your browser. Turn them, use them, take them apart.
+Pixel art weapons and a fighter jet in real 3D. They run in your browser. Turn them, use them, take them apart.
 
 ### [AK-47 Christmas](ak47-christmas)
 
@@ -14,13 +14,17 @@ Pixel art weapons in real 3D. They run in your browser. Turn them, use them, tak
 
 [![Nightfall Rifle](media/nightfall-rifle.webp)](nightfall-rifle)
 
+### [Stormwing Jet](stormwing-jet)
+
+[![Stormwing Jet](media/stormwing-jet.webp)](stormwing-jet)
+
 ## Make your own
 
 Give this link to your AI agent and say what you want:
 
 > Make me a katana from https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art
 
-It asks for your name, your colour and your style, then builds it. You can also ask for a weapon that is not here yet. (Agents start with [AGENTS.md](AGENTS.md).)
+It asks for your name, your colour and your style, then builds it. You can also ask for something that is not here yet. (Agents start with [AGENTS.md](AGENTS.md).)
 
 ## Run it yourself
 

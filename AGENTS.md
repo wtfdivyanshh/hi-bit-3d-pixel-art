@@ -4,7 +4,7 @@
 
 Before you build or change anything, ask the person in one message, and wait for the answers:
 
-1. **Which weapon?** AK-47, katana, rifle, or a new one.
+1. **Which one?** AK-47, katana, rifle, jet, or a new one.
 2. **What should be written on it?** A name, a word, or nothing.
 3. **Which main colour?**
 4. **Anything special?** Fire, a theme, a picture to follow.
@@ -15,11 +15,12 @@ Skip what they already told you. Never guess the name: not from the pictures her
 
 Clone `https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art.git`, go into the folder, `npm install`, `npm run dev`.
 
-| Weapon | Folder | Address |
+| Piece | Folder | Address |
 |---|---|---|
 | AK-47 | `ak47-christmas` | http://localhost:5210 |
 | Katana | `voidblade-katana` | http://localhost:5230 |
 | Rifle | `nightfall-rifle` | http://localhost:5220 |
+| Jet | `stormwing-jet` | http://localhost:5250 |
 
 | Change | File |
 |---|---|
@@ -29,7 +30,7 @@ Clone `https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art.git`, go into the fol
 | Fire (`FIRE`), controls, the show | `src/*/index.js` |
 | Outlines, light, glow | `src/*/post.js` |
 
-For a new weapon, copy the closest folder and build a new shape in `model.js`, in named groups. Do not only recolour the old one.
+For a new piece, copy the closest folder and build a new shape in `model.js`, in named groups. Do not only recolour the old one.
 
 ## 3. Check
 
