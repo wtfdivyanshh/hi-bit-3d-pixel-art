@@ -1,6 +1,6 @@
 # Hi-Bit 3D Pixel Art
 
-Pixel art weapons and a fighter jet in real 3D. They run in your browser. Turn them, use them, take them apart.
+Pixel art weapons, a fighter jet and a sniper girl in real 3D. They run in your browser. Turn them, use them, take them apart.
 
 ### [AK-47 Christmas](ak47-christmas)
 
@@ -17,6 +17,10 @@ Pixel art weapons and a fighter jet in real 3D. They run in your browser. Turn t
 ### [Stormwing Jet](stormwing-jet)
 
 [![Stormwing Jet](media/stormwing-jet.webp)](stormwing-jet)
+
+### [White Sniper](white-sniper)
+
+[![White Sniper](media/white-sniper.webp)](white-sniper)
 
 ## Make your own
 

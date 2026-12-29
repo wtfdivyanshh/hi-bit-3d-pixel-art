@@ -4,7 +4,7 @@
 
 Before you build or change anything, ask the person in one message, and wait for the answers:
 
-1. **Which one?** AK-47, katana, rifle, jet, or a new one.
+1. **Which one?** AK-47, katana, rifle, jet, sniper girl, or a new one.
 2. **What should be written on it?** A name, a word, or nothing.
 3. **Which main colour?**
 4. **Anything special?** Fire, a theme, a picture to follow.
@@ -21,6 +21,7 @@ Clone `https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art.git`, go into the fol
 | Katana | `voidblade-katana` | http://localhost:5230 |
 | Rifle | `nightfall-rifle` | http://localhost:5220 |
 | Jet | `stormwing-jet` | http://localhost:5250 |
+| Sniper girl | `white-sniper` | http://localhost:5280 |
 
 | Change | File |
 |---|---|
@@ -29,6 +30,8 @@ Clone `https://github.com/wtfdivyanshh/hi-bit-3d-pixel-art.git`, go into the fol
 | Colours, the first is the default | `src/*/themes.js` |
 | Fire (`FIRE`), controls, the show | `src/*/index.js` |
 | Outlines, light, glow | `src/*/post.js` |
+
+The sniper girl is built differently: colours in `src/look.js`, controls and the show in `src/scene.js`, poses in `src/girl.js`. For pictures, see the top of `tools/shot.mjs`. Her shape is made with Python (`numpy`, `scipy`, `scikit-image`, `bpy`, `trimesh`, `pyembree`): change `tools/model/parts.py`, run `tools/model/build.py`, then `tools/model/pack.py`.
 
 For a new piece, copy the closest folder and build a new shape in `model.js`, in named groups. Do not only recolour the old one.
 
